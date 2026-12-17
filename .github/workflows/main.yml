@@ -56,7 +56,7 @@ jobs:
         EXCLUDE_REPOS: ${{ secrets.EXCLUDE_REPOS }}
         EXCLUDE_LANGS: ${{ secrets.EXCLUDE_LANGS }}
         EXCLUDE_PRIVATE: "false"
-        SILENT: "true"
+        SILENT: "false"
         MAX_RETRIES: 5
 
     - name: Commit to the repo
