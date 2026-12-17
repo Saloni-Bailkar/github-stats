@@ -37,6 +37,17 @@ jobs:
         git pull
         git checkout generated || git checkout -b generated
 
+    - name: Check access token
+      run: |
+        if [ -z "$ACCESS_TOKEN" ]; then
+          echo "ACCESS_TOKEN is missing or empty"
+          exit 1
+        else
+          echo "ACCESS_TOKEN is available"
+        fi
+      env:
+        ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+
     - name: Generate images
       run: |
         ./zig-out/bin/github-stats
