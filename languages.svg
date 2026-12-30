@@ -134,22 +134,22 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #555555; 
-  width: 31.364%;
+  width: 31.361%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 20.336%;
+  width: 20.334%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 15.712%;
+  width: 15.710%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 10.768%;
+  width: 10.767%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 8.716%;
+  width: 8.715%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 5.546%;
+  width: 5.545%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
   width: 3.295%;
@@ -158,7 +158,7 @@ div.ellipsis {
   width: 2.374%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
-  width: 1.504%;
+  width: 1.503%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
   width: 0.295%;
@@ -171,6 +171,9 @@ div.ellipsis {
 " class="progress-item"></span><span style="
   background-color: #4F5D95; 
   width: 0.011%;
+" class="progress-item"></span><span style="
+  background-color: #b07219; 
+  width: 0.010%;
 " class="progress-item"></span>
 </span>
 </div>
@@ -207,7 +210,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
-  <span class="percent">20.34%</span>
+  <span class="percent">20.33%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -383,6 +386,22 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">PHP</span>
+  <span class="percent">0.01%</span>
+</li>
+<li style="animation-delay: 2100ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #b07219;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">Java</span>
   <span class="percent">0.01%</span>
 </li>
 
